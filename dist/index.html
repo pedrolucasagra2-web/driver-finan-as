@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101512">
+  <title>DRIVER FINANCE | Gestão financeira para motoristas de app</title>
+  <meta name="description" content="Organize receitas de Uber e 99, registre os custos do carro e acompanhe o resultado das suas corridas no DRIVER FINANCE.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="DRIVER FINANCE | Saiba quanto sobra das suas corridas">
+  <meta property="og:description" content="Acompanhe receitas, despesas e lucro das suas corridas em um só painel.">
+  <link rel="icon" href="assets/icone.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Driver Finance, início"><span class="brand-mark" aria-hidden="true"></span><span>DRIVER<span class="brand-accent"> FINANCE</span></span></a>
+      <nav aria-label="Navegação da página"><a href="#demonstracao">Demonstração</a><a href="#beneficios">Benefícios</a><a href="#duvidas">Dúvidas</a></nav>
+      <a class="button button-small button-outline" href="https://pay.kiwify.com.br/6tal8AE" data-checkout>Comprar <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span> Gestão financeira para motoristas de app</p>
+          <h1 id="titulo">Quanto sobra<br> <em>das suas corridas?</em></h1>
+          <p class="hero-lead">Reúna seus ganhos de Uber e 99, registre os custos do carro e veja o resultado das suas corridas em um só painel.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://pay.kiwify.com.br/6tal8AE" data-checkout>Quero controlar meus ganhos <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#demonstracao"><span class="play" aria-hidden="true"></span> Ver o painel</a>
+          </div>
+          <p class="buy-note">Compra pelo checkout da Kiwify</p>
+        </div>
+        <figure class="hero-visual">
+          <div class="visual-scene" aria-hidden="true"></div>
+          <div class="hero-device device"><img src="assets/painel.webp" width="780" height="1463" alt="Tela do DRIVER FINANCE no celular com meta mensal, receita bruta, despesas, lucro líquido e rendimento."></div>
+          <div class="device-tag" aria-hidden="true"><span></span> Visão do resultado</div>
+          <figcaption>Captura real do sistema · Valores da demonstração</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="summary-bar">
+      <div class="container summary-inner">
+        <span>Feito para quem dirige com <strong>Uber e 99</strong></span>
+        <div aria-label="O que você acompanha"><span>Receitas</span><span>Despesas</span><span>Lucro</span></div>
+      </div>
+    </div>
+
+    <section id="demonstracao" class="section container" aria-labelledby="demo-titulo">
+      <div class="section-intro">
+        <p class="eyebrow"><span aria-hidden="true"></span> Demonstração</p>
+        <h2 id="demo-titulo">Veja como é por dentro</h2>
+        <p>Explore capturas da versão apresentada no celular ou assista ao sistema em uso.</p>
+      </div>
+      <div class="demo-layout">
+        <div class="demo-controls">
+          <div class="demo-list" aria-label="Selecione uma tela">
+            <button type="button" data-demo="painel" aria-pressed="true"><span class="demo-symbol" aria-hidden="true">◫</span><span><strong>Resumo financeiro</strong><small>Receitas, despesas e lucro no painel</small></span><span class="demo-arrow" aria-hidden="true">↗</span></button>
+            <button type="button" data-demo="graficos" aria-pressed="false"><span class="demo-symbol" aria-hidden="true">◔</span><span><strong>Gráficos</strong><small>Receita por plataforma e despesas por categoria</small></span><span class="demo-arrow" aria-hidden="true">↗</span></button>
+            <button type="button" data-demo="historico" aria-pressed="false"><span class="demo-symbol" aria-hidden="true">≡</span><span><strong>Histórico</strong><small>Consulte os lançamentos registrados</small></span><span class="demo-arrow" aria-hidden="true">↗</span></button>
+            <button type="button" data-demo="combustivel" aria-pressed="false"><span class="demo-symbol" aria-hidden="true">▤</span><span><strong>Calculadora de combustível</strong><small>Estime o custo usando os dados do seu carro</small></span><span class="demo-arrow" aria-hidden="true">↗</span></button>
+          </div>
+          <a class="button button-outline watch" href="assets/demonstracao.mp4" id="watch-demo"><span class="play" aria-hidden="true"></span> Assistir à demonstração</a>
+        </div>
+        <figure class="screen-stage">
+          <div class="screen-device device"><img id="demo-image" src="assets/painel.webp" width="780" height="1463" alt="Resumo financeiro no celular com receitas, despesas, lucro e rendimento." loading="lazy"></div>
+          <figcaption id="demo-caption" aria-live="polite">Resumo financeiro · Captura real</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="benefit-band" id="beneficios" aria-labelledby="beneficios-titulo">
+      <div class="section container">
+        <div class="section-intro">
+          <p class="eyebrow"><span aria-hidden="true"></span> Controle na rotina</p>
+          <h2 id="beneficios-titulo">Dos repasses ao resultado</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">↗</span>
+            <h3>Reúna os ganhos de Uber e 99</h3>
+            <p>Lance os valores recebidos em cada app e veja no gráfico de onde vem sua receita.</p>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">−</span>
+            <h3>Acompanhe o custo de rodar</h3>
+            <p>Registre combustível, manutenção e outras despesas. Use a calculadora para estimar o gasto com combustível pelo preço do litro, consumo do carro e distância.</p>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">◎</span>
+            <h3>Veja quanto falta para a meta</h3>
+            <p>Ajuste sua meta mensal de lucro e acompanhe o progresso com base nas receitas e despesas que você registrou.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container compare-section" aria-labelledby="comparacao-titulo">
+      <div class="section-intro">
+        <h2 id="comparacao-titulo">O que muda quando você registra os gastos?</h2>
+      </div>
+      <div class="compare-grid">
+        <article class="compare before">
+          <h3>Sem controle financeiro</h3>
+          <ul><li>Repasses espalhados entre aplicativos</li><li>Abastecimentos e revisões lembrados de cabeça</li><li>Dificuldade para saber quanto sobrou</li></ul>
+        </article>
+        <article class="compare after">
+          <h3>Com o DRIVER FINANCE</h3>
+          <ul><li>Receitas organizadas por plataforma</li><li>Despesas e lançamentos reunidos no histórico</li><li>Lucro calculado com base no que você registra</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="offer-wrap container" aria-labelledby="oferta-titulo">
+      <div class="offer">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true"></span> DRIVER FINANCE</p>
+          <h2 id="oferta-titulo">Descubra quanto fica com você</h2>
+          <p>Organize o dinheiro das corridas, acompanhe o custo de rodar e veja seu lucro com os valores que você registra.</p>
+        </div>
+        <div class="offer-action">
+          <div class="offer-price">R$ 29,90 <small>à vista</small></div>
+          <a class="button button-primary" href="https://pay.kiwify.com.br/6tal8AE" data-checkout>Comprar na Kiwify <span aria-hidden="true">↗</span></a>
+          <small>Condições de pagamento no checkout</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="duvidas" class="section container faq-layout" aria-labelledby="faq-titulo">
+      <div class="section-intro"><h2 id="faq-titulo">Perguntas frequentes</h2></div>
+      <div class="faq-list">
+        <details><summary>Para quem é o DRIVER FINANCE?</summary><p>Para motoristas de aplicativos que querem registrar o que recebem, acompanhar os gastos do carro e entender quanto sobra das corridas.</p></details>
+        <details><summary>Posso registrar receitas de Uber e 99?</summary><p>Sim. No lançamento de uma receita, você informa a plataforma. O painel apresenta a divisão das receitas por app.</p></details>
+        <details><summary>Como os dados entram no painel?</summary><p>Você informa suas receitas e despesas no sistema. Para que o lucro represente sua rotina, inclua todos os custos que quiser considerar nesse cálculo.</p></details>
+        <details><summary>Posso ver o sistema no celular antes de comprar?</summary><p>Sim. A <a href="#demonstracao">demonstração desta página</a> mostra a interface em uso no celular, com capturas do painel, dos gráficos e do histórico.</p></details>
+        <details><summary>Onde vejo o preço e as condições de pagamento?</summary><p>Abra o <a href="https://pay.kiwify.com.br/6tal8AE" data-checkout>checkout da Kiwify</a> para consultar o valor e as condições da oferta.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#inicio" aria-label="Driver Finance, início"><span class="brand-mark" aria-hidden="true"></span><span>DRIVER<span class="brand-accent"> FINANCE</span></span></a>
+      <a href="#demonstracao">Ver demonstração ↑</a>
+    </div>
+  </footer>
+  <div class="mobile-cta" aria-label="Comprar">
+    <a class="button button-primary" href="https://pay.kiwify.com.br/6tal8AE" data-checkout>Comprar na Kiwify <span aria-hidden="true">↗</span></a>
+  </div>
+  <dialog id="video-dialog" aria-labelledby="video-title">
+    <div class="video-head"><h2 id="video-title">Demonstração do DRIVER FINANCE</h2><button id="close-video" aria-label="Fechar demonstração" autofocus>×</button></div>
+    <video controls playsinline preload="none" poster="assets/painel.webp" aria-describedby="video-description">
+      <source src="assets/demonstracao.mp4" type="video/mp4">
+      <track kind="captions" label="Português" srclang="pt-BR" src="assets/legendas.vtt" default>
+    </video>
+    <p id="video-description">Gravação sem narração. As legendas descrevem as telas exibidas.</p>
+  </dialog>
+</body>
+</html>
